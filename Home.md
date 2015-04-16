@@ -142,4 +142,120 @@ Here is the link to experiments:
         In this experiment, I have tried replicating the course application taught by sir in the class. Here 3 different profiles are maintained namely:admin, faculty and student. Admin maintains accounts, faculty teaches and authors courses and students register in different classes. So UserService and CourseService are maintained. UserService maintains user data and ligin logout functionality. CourseService maintains the courseinfo and course add remove and get functionalities.
     </p>
 </ul>
+<h3>
+    This is my sixth blog
+</h3>
+<p>This is my seventh week of web development class and in this week I am doing experiments related to Node JS</p>
+Here is the link to experiments:
+<a href="../story/index.htm?../experiments/week7/story7.txt">Week 7 : Node js Experiments</a>
+<h3>Experiment Description</h3>
+<ul>
+    <li><b>Developer Info Using Node js</b></li>
+    <p>
+        In this experiment I have used Openshift instead of IIS server to host the Node experiments as Node is not supported by IIS. Here I have created a simple server which maintains the Developer information. From the front-end user can perform various operations like edit, remove, add new developer <b>(CRUD operations)</b>. For front end I have used Angular and for the server, I have used Node. We use various http commands like 'get','post' to retrive and post the data from server. Front end, Angular JS and Node as together represents nice example of MVC architecture.
+    </p>
+    <li><b>Login Service using Node</b></li>
+    <p>
+        In this experiment, I have continued with user profile as done in Angular experiments. But here, I am storing the user info on server so that it maintains the state till the server is on. In this experiment I have done the first step that is login. When user enters valid username and password, it goes back to the server and after doing validation he is able to login if the result match.
+    </p>
+    <li><b>Profile Edit using Node</b></li>
+    <p>
+        In this experiment, I have continued with user profile as done in Angular experiments. But here, I am storing the user info on server so that it maintains the state till the server is on. In this experiment, after logging in, the user is able to see his profile as well as edit the data. That data state is stored in server and maintained till the server is restarted.
+    </p>
+    <li><b>Uploading Profile Pic using node</b></li>
+    <p>
+        In this experiment, I have continued with user profile as done in Angular experiments. But here, I am storing the user info on server so that it maintains the state till the server is on. In this experiment, after logging in, the user is able to see his profile as well as edit the data. Here also user is able to upload his profile pic which is stored in server till it gets restarted.
+    </p>
+    <li><b>Add new user using Node</b></li>
+    <p>
+        In this experiment, I have continued with user profile as done in Angular experiments. But here, I am storing the user info on server so that it maintains the state till the server is on. In this experiment, I have provided a functionaloty of registering a new user. Here one can register himself as new user and use that credential to login.
+    </p>
+</ul>
+<h3>
+    This is my seventh blog
+</h3>
+<p>This is my eighth week of web development class and in this week I am doing experiments related to MongoDB</p>
+Here is the link to experiments:
+<a href="../story/index.htm?../experiments/week8/story8.txt">Week 8 : MongoDB Experiments</a>
+<h3>Experiment Description</h3>
+<ul>
+    <li><b>Developer Info</b></li>
+    <p>
+        In this experiment, I have added to last week's experiment of developer data using Node on Openshift. There, I was maintaining the data on server, so everytime the server was restarted, the data used to vanish. Instead here I am using MongoDB to store and fetch the data. I have used the MongoDB and RockMongo on openshift for connecting to the database.
+    </p>
+    <li><b>User Login</b></li>
+    <p>
+        In this experiment, I have stored the user credential in <i>UserModel</i> collection in the MongoDB. I have tried connectiong to the database and use that data to login. 
+    </p>
+    <li><b>Profile Edit</b></li>
+    <p>
+        In this experiment, I have stored the user credential in <i>UserModel</i> collection in the MongoDB. I have tried connectiong to the database and use that data to login. 
+    </p>
+    <li><b>Add new user</b></li>
+    <p>
+        In this experiment, I have provided an option of registration to the user. Here the info entered by user is passed to Node server as json object and then that object is inserted in the user collection.
+    </p>
+    <li><b>Browse User Profiles</b></li>
+    <p>
+        In this experiment, after logging in, a user can see other user's profile: their basic information. This will be further enhanced to be used in my project to view other people's profiles, follow them,like and review their portfolios.
+    </p>
+</ul>
+<h3>
+    This is my eighth blog
+</h3>
+<p>This is my ninth week of web development class and in this week I am doing experiments related to my project</p>
+Here is the link to experiments:
+<a href="../story/index.htm?../experiments/week9/story9.txt">Week 9 : Project Related Experiments-1</a>
+<h3>Experiment Description</h3>
+<ul>
+    <li><b>Star Rating</b></li>
+    <p>
+        Here in this experiment, I have displayed the usage of star ratings. We are supposed to comment on some user portfolio or search object and maybe rate it too. So I have added this star rating for that. I am using a plugin <i>rateit</i> for it. It uses css and jQuery to display the visual effects.
+    </p>
+    <li><b>Place Search Autocomplete</b></li>
+    <p>
+        In this experiment I have used the Google maps API for providing the option for autocomplete. I need the user to enter any city he has visited, so I have restricetd the search to cities only.
+    </p>
+    <li><b>Background Video</b></li>
+    <p>
+        In this experiment, I have tried playing a video in the background which will be my project home page. CSS does not support videos as background but HTML5 supports that. Here I have deon that through autolooping <strong>video</strong> tag. Also user can pause/unpause the video at his will.
+    </p>
+    <li><b>Sign Up Modal</b></li>
+    <p>
+        In this experiment, I have provided an option of registration to the user. Here the info entered by user is passed to Node server as json object and then that object is inserted in the user collection.
+    </p>
+    <li><b>Travel Destination Search</b></li>
+    <p>
+        In this experiment, a user can search famous tourist destinations of a particular city. The purpose is to make user select the places he had visited in the city and fill in the details. I have used freebase API for getting tourist attractions of a place.
+    </p>
+</ul>
+<h3>
+    This is my eighth blog
+</h3>
+<p>This is my tenth week of web development class and in this week I am doing experiments related to my project</p>
+Here is the link to experiments:
+<a href="../story/index.htm?../experiments/week10/story10.txt">Week 10 : Project Related Experiments-2</a>
+<h3>Experiment Description</h3>
+<ul>
+    <li><b>Home Page</b></li>
+    <p>
+        In this experiment, I have used one of the bootstrap templates which I might be using for my project's home page.
+    </p>
+    <li><b>Usage of Foursquare API</b></li>
+    <p>
+        In this experiment, I have shown the usage of freebase API. When user enters a city name, a call to API is made and famous tourist attractions of that city are returned.
+    </p>
+    <li><b>Usage of Freebase API</b></li>
+    <p>
+        In this experiment, I have shown the usage of freebase API. When user enters a place, a call to API is made and details of that place is returned.
+    </p>
+    <li><b>Home page decoration</b></li>
+    <p>
+        In this experiment, I have provided Experiment, Project and Documentation links with special CSS and javascript effects.
+    </p>
+    <li><b>Menu for Mobile site</b></li>
+    <p>
+        In this experiment, I have created menu for mobile sote which will be called on homepage when the size is reduced to mobile site's site. I have not used bootstrap for that. It is made by using simple CSS only.
+    </p>
+</ul>
 
